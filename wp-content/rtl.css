@@ -24,7 +24,7 @@ html[dir="rtl"] .wpr-feature-list-right .wpr-feature-list-content-wrap{padding-r
 .elementor-invisible{visibility:visible!important;opacity:1!important;animation:none!important}
 
 /* RTL structure fixes */
-html[dir="rtl"] .wpr-feature-list-item{flex-direction:row-reverse!important}
+html[dir="rtl"] .wpr-feature-list-item{flex-direction:row!important}
 html[dir="rtl"] .wpr-feature-list-content-wrap{text-align:right!important;padding-right:16px;padding-left:0!important}
 html[dir="rtl"] .elementor-image-box-content,
 html[dir="rtl"] .elementor-image-box-title,
@@ -46,6 +46,7 @@ html[dir="rtl"] .elementor-widget-image-carousel .swiper,
 html[dir="rtl"] .elementor-widget-media-carousel .swiper{direction:ltr}
 
 /* force the feature-list rows to mirror even when the variant sets display:block */
-html[dir="rtl"] .wpr-feature-list-item{display:flex!important;flex-direction:row-reverse!important;align-items:center}
+html[dir="rtl"] .wpr-feature-list-item{display:flex!important;flex-direction:row!important;align-items:center}
 html[dir="rtl"] .elementor-image-box-img{margin-left:auto!important;margin-right:0!important}
+html[dir="rtl"] .elementor-image-box-img img{margin-left:auto!important;margin-right:0!important;display:block}
 html[dir="rtl"] .elementor-image-box-wrapper{text-align:right}
