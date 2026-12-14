@@ -1,0 +1,46 @@
+/* BG Group - shared language switch + Arabic (RTL) adjustments */
+a.lang-switch{
+  display:inline-block; margin:0 16px 0 0; padding:7px 16px; border:1px solid #ec008c;
+  border-radius:4px; color:#ec008c; font-weight:700; font-size:14px; line-height:1.2;
+  text-decoration:none; vertical-align:middle; font-family:Tajawal,Roboto,Arial,sans-serif;
+  transition:background-color .2s ease,color .2s ease;
+}
+a.lang-switch:hover{background:#ec008c;color:#fff}
+.site-header-main-section-right a.lang-switch{margin:0 14px 0 0}
+html[dir="rtl"] a.lang-switch{margin:0 0 0 16px}
+
+html[dir="rtl"] body,html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,
+html[dir="rtl"] h4,html[dir="rtl"] h5,html[dir="rtl"] h6,html[dir="rtl"] p,
+html[dir="rtl"] li,html[dir="rtl"] a,html[dir="rtl"] span,html[dir="rtl"] div,
+html[dir="rtl"] input,html[dir="rtl"] button{
+  font-family:'Tajawal','Roboto','Roboto Condensed',Arial,sans-serif;
+}
+html[dir="rtl"] .elementor-widget-text-editor,html[dir="rtl"] .elementor-widget-text-editor p,
+html[dir="rtl"] .wpr-feature-list-content-wrap{text-align:right}
+html[dir="rtl"] .wpr-feature-list-title{text-align:right}
+html[dir="rtl"] .wpr-feature-list-right .wpr-feature-list-content-wrap{padding-right:20px;padding-left:0}
+
+/* Static copy: Elementor entrance animations must never hide content */
+.elementor-invisible{visibility:visible!important;opacity:1!important;animation:none!important}
+
+/* RTL structure fixes */
+html[dir="rtl"] .wpr-feature-list-item{flex-direction:row-reverse!important}
+html[dir="rtl"] .wpr-feature-list-content-wrap{text-align:right!important;padding-right:16px;padding-left:0!important}
+html[dir="rtl"] .elementor-image-box-content,
+html[dir="rtl"] .elementor-image-box-title,
+html[dir="rtl"] .elementor-image-box-description{text-align:right}
+html[dir="rtl"] .elementor-widget-heading .elementor-heading-title{text-align:inherit}
+html[dir="rtl"] .elementor-widget-heading.elementor-align-left .elementor-heading-title,
+html[dir="rtl"] .elementor-align-left{text-align:right}
+html[dir="rtl"] .elementor-widget-icon-list .elementor-icon-list-item{flex-direction:row-reverse}
+html[dir="rtl"] .elementor-widget-icon-list .elementor-icon-list-text{padding-right:8px;padding-left:0}
+html[dir="rtl"] .elementor-widget-button.elementor-align-left,
+html[dir="rtl"] .elementor-widget-button .elementor-align-left{text-align:right}
+
+/* image-box: keep the icon on the reading side and centre it over right-aligned text */
+html[dir="rtl"] .elementor-image-box-wrapper{text-align:right}
+html[dir="rtl"] .elementor-position-top .elementor-image-box-img{margin-left:0;margin-right:0}
+/* logo carousels keep their original slide geometry in RTL */
+html[dir="rtl"] .elementor-widget-image-carousel .elementor-image-carousel-wrapper,
+html[dir="rtl"] .elementor-widget-image-carousel .swiper,
+html[dir="rtl"] .elementor-widget-media-carousel .swiper{direction:ltr}
