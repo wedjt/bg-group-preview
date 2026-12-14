@@ -58,3 +58,7 @@ html[dir="rtl"] .elementor-image-box-img{display:inline-block!important;margin:0
 /* card icon to the right edge in RTL */
 html[dir="rtl"] .elementor-image-box-img{text-align:right!important;width:100%!important;margin:0!important}
 html[dir="rtl"] .elementor-image-box-img img{margin:0!important;display:inline-block!important}
+
+/* mobile header language switch */
+a.lang-switch-mobile{display:inline-block;margin:0 10px 0 0;padding:6px 12px;font-size:13px}
+html[dir="rtl"] a.lang-switch-mobile{margin:0 0 0 10px}
