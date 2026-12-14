@@ -54,3 +54,7 @@ html[dir="rtl"] .elementor-image-box-wrapper{text-align:right}
 /* catalogue banner heading + card icons on the reading side */
 html[dir="rtl"] .elementor-element-2856576 .elementor-heading-title{text-align:right}
 html[dir="rtl"] .elementor-image-box-img{display:inline-block!important;margin:0!important}
+
+/* card icon to the right edge in RTL */
+html[dir="rtl"] .elementor-image-box-img{text-align:right!important;width:100%!important;margin:0!important}
+html[dir="rtl"] .elementor-image-box-img img{margin:0!important;display:inline-block!important}
