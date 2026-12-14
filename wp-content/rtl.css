@@ -44,3 +44,8 @@ html[dir="rtl"] .elementor-position-top .elementor-image-box-img{margin-left:0;m
 html[dir="rtl"] .elementor-widget-image-carousel .elementor-image-carousel-wrapper,
 html[dir="rtl"] .elementor-widget-image-carousel .swiper,
 html[dir="rtl"] .elementor-widget-media-carousel .swiper{direction:ltr}
+
+/* force the feature-list rows to mirror even when the variant sets display:block */
+html[dir="rtl"] .wpr-feature-list-item{display:flex!important;flex-direction:row-reverse!important;align-items:center}
+html[dir="rtl"] .elementor-image-box-img{margin-left:auto!important;margin-right:0!important}
+html[dir="rtl"] .elementor-image-box-wrapper{text-align:right}
